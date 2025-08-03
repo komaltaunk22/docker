@@ -1,0 +1,16 @@
+# Node.js
+frontend/node_modules/
+frontend/.env
+frontend/.vscode/
+
+# Python/Flask
+backend/__pycache__/
+backend/.vscode/
+backend/.env
+
+# Docker and system files
+*.pyc
+__pycache__/
+.env
+.DS_Store
+*.log
